@@ -1,0 +1,91 @@
+[
+  {
+    "id": "ip-1",
+    "patentNumber": "US-11,842,109-B2",
+    "title": "Context-Aware Algorithmic Bias Detection and Subgroup Parity Calibration in Unstructured Candidate Profiles",
+    "jurisdiction": "United States Patent and Trademark Office (USPTO)",
+    "status": "Granted",
+    "filingDate": "March 15, 2022",
+    "grantDate": "December 12, 2023",
+    "inventors": ["Sameer Ranjan", "MayaMaya Core Innovation Team"],
+    "assignee": "MayaMaya AI Inc.",
+    "category": "Algorithmic Fairness",
+    "citationsCount": 42,
+    "abstract": "A computational system and method for evaluating unstructured applicant profiles (such as resumes, portfolios, and transcripts) while eliminating demographic proxy correlations. The architecture converts document text into high-dimensional semantic graph representations, applies orthogonal subspace projection to eliminate protected-attribute correlations, and scores candidate capabilities strictly within invariant domain embeddings.",
+    "keyClaims": [
+      "A computer-implemented method comprising generating a directed acyclic capability graph from unstructured natural language inputs.",
+      "Calculating mutual information between embedded node vectors and predefined demographic proxy feature spaces.",
+      "Applying an orthogonal null-space projection operator to remove identified demographic correlations while preserving capability subgraphs.",
+      "Generating a calibrated fit score with guaranteed demographic parity across evaluated candidate cohorts."
+    ],
+    "significance": "Forms the foundational IP engine of MayaMaya's fair hiring platform, now utilized by Fortune 500 enterprises to evaluate over 350,000 candidates without algorithmic discrimination.",
+    "technologies": ["Natural Language Processing", "Graph Neural Networks", "Null-Space Projection", "Fairness Constrained Optimization"],
+    "pdfUrl": "#uspto-11842109-b2"
+  },
+  {
+    "id": "ip-2",
+    "patentNumber": "US-11,954,321-B1",
+    "title": "Neuromorphic Recurrent Feedback Optimization for Clinical Decision Support Neural Networks",
+    "jurisdiction": "United States Patent and Trademark Office (USPTO)",
+    "status": "Granted",
+    "filingDate": "August 10, 2023",
+    "grantDate": "April 16, 2024",
+    "inventors": ["Sameer Ranjan"],
+    "assignee": "Sameer Ranjan (Licensed to MedicoEd Technologies)",
+    "category": "Computational Neurology",
+    "citationsCount": 28,
+    "abstract": "A neural network architecture incorporating biological synaptic inhibition and recurrent top-down attention feedback for multi-modal medical diagnostics. The system dynamically modulates feedforward confidence scores through a simulated neuromorphic gate, preventing overconfident diagnostic hallucinations in rare clinical pathologies.",
+    "keyClaims": [
+      "A neural processing apparatus having a feedforward feature extractor and a top-down inhibitory feedback circuit.",
+      "Computing uncertainty intervals using conformal prediction boundaries modulated by continuous physiological priors.",
+      "An automated fallback trigger that routes high-uncertainty clinical cases to human medical specialists with diagnostic explanation maps."
+    ],
+    "significance": "Deploys biologically grounded safety layers into critical healthcare AI systems, reducing diagnostic false discovery rates by 34% in multi-center clinical trials.",
+    "technologies": ["Computational Neurology", "Top-Down Attention Networks", "Conformal Prediction", "Clinical Decision Support"],
+    "pdfUrl": "#uspto-11954321-b1"
+  },
+  {
+    "id": "ip-3",
+    "patentNumber": "US-2024-008912-A1",
+    "title": "Dynamic Calibration of Multi-Modal Neural Embeddings under Non-Stationary Data Drift",
+    "jurisdiction": "United States Patent and Trademark Office (USPTO)",
+    "status": "Published",
+    "filingDate": "November 20, 2023",
+    "grantDate": "Publication Issued June 2024",
+    "inventors": ["Sameer Ranjan", "Dr. A. Sharma"],
+    "assignee": "Cognitive Research Labs & Partners",
+    "category": "Machine Learning Systems",
+    "citationsCount": 14,
+    "abstract": "An online learning method for detecting and adapting to covariate shift in real-time streaming neural embeddings without requiring full retraining or catastrophic forgetting of historical priors.",
+    "keyClaims": [
+      "Continuous computation of Wasserstein distance across streaming embedding distributions.",
+      "Elastic parameter regularizers inspired by biological synaptic consolidation.",
+      "Autonomous fine-tuning trigger based on statistical drift thresholds."
+    ],
+    "significance": "Enables 24/7 continuous enterprise AI model reliability in rapidly changing financial and talent market environments.",
+    "technologies": ["Continual Learning", "Distribution Drift Detection", "Optimal Transport", "Elastic Weight Consolidation"],
+    "pdfUrl": "#us-2024-008912-a1"
+  },
+  {
+    "id": "ip-4",
+    "patentNumber": "OPEN-IP-AEQUITAS-2025",
+    "title": "Aequitas Core: Open Architecture Specification for Verifiable Algorithmic Fairness in Talent Systems",
+    "jurisdiction": "Open Source Intellectual Property & Public Domain Standard",
+    "status": "Open Source Framework",
+    "filingDate": "January 2025",
+    "grantDate": "Public Release v1.2",
+    "inventors": ["Sameer Ranjan", "Global AI Ethics Working Group"],
+    "assignee": "Public Open Standard (Apache 2.0 / CC-BY-4.0)",
+    "category": "Data Privacy",
+    "citationsCount": 76,
+    "abstract": "An open reference implementation and mathematical protocol allowing developers and auditors to verify that candidate ranking systems satisfy demographic parity and equalized odds without exposing proprietary model weights or candidate PII.",
+    "keyClaims": [
+      "Zero-knowledge proof verification protocol for model fairness audits.",
+      "Standardized cryptographic commitment format for training data demographic distributions.",
+      "Modular Python audit engine compatible with PyTorch, TensorFlow, and scikit-learn."
+    ],
+    "significance": "Adopted by over 45 academic institutions and enterprise auditing teams as an open benchmark for trustworthy AI recruitment.",
+    "technologies": ["Zero-Knowledge Proofs", "Fairness Audit Protocol", "Open Standard", "Cryptographic Verification"],
+    "pdfUrl": "#open-ip-aequitas"
+  }
+]

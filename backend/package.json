@@ -1,0 +1,13 @@
+{
+  "name": "mentor-website-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend API service for Sameer Ranjan personal website",
+  "scripts": {
+    "start": "node --loader ts-node/esm server.ts",
+    "dev": "node --watch server.ts"
+  },
+  "keywords": ["api", "personal-website", "backend"],
+  "author": "Sameer Ranjan Team",
+  "license": "MIT"
+}

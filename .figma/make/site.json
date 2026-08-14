@@ -1,0 +1,11 @@
+{
+  "title": "Personal.web",
+  "description": "Showcases a data scientist's expertise, speaking topics, and mentorship services with clear navigation and contact options for booking engagements.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

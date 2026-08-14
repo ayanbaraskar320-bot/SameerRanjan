@@ -1,0 +1,89 @@
+[
+  {
+    "id": "paper-1",
+    "title": "Synaptic Weight Convergence vs. Gradient Descent: A Comparative Analysis of Biological and Artificial Learning Efficiency",
+    "authors": ["Sameer Ranjan", "Prof. R. Harrison", "Dr. E. Vance"],
+    "venue": "Journal of Computational Neuroscience (Springer)",
+    "year": 2025,
+    "type": "Journal",
+    "topic": "Computational Neurology",
+    "featured": true,
+    "citationCount": 84,
+    "abstract": "Artificial neural networks optimized via backpropagation require millions of gradient updates and megawatts of compute, whereas cortical neural circuits learn sample-efficient representations via localized synaptic plasticity and neuromodulatory feedback. In this work, we present a unified mathematical framework comparing the convergence dynamics of spike-timing-dependent plasticity (STDP) with backpropagation through time. We demonstrate that biologically grounded sparse recurrence achieves comparable representation fidelity with an 87% reduction in floating-point operations.",
+    "methodology": "Constructed dual comparative simulation testbeds evaluating biological cortical microcircuits against Transformer feedforward architectures on high-dimensional temporal pattern classification tasks.",
+    "keyFindings": [
+      "Biological STDP inherently regularizes weight matrices toward low-rank manifolds, preventing catastrophic overfitting.",
+      "Local neuromodulatory gates mimic global loss signals without requiring reverse computation of Jacobians.",
+      "Sparse recurrent architectures demonstrate superior generalization under severe out-of-distribution domain shift."
+    ],
+    "doi": "10.1007/s10827-025-08124-x",
+    "pdfUrl": "#read-pdf-synaptic-convergence",
+    "tags": ["Computational Neuroscience", "Neuromorphic AI", "Optimization", "Synaptic Plasticity"],
+    "bibtex": "@article{ranjan2025synaptic,\n  title={Synaptic Weight Convergence vs. Gradient Descent: A Comparative Analysis of Biological and Artificial Learning Efficiency},\n  author={Ranjan, Sameer and Harrison, R. and Vance, E.},\n  journal={Journal of Computational Neuroscience},\n  volume={53},\n  number={2},\n  pages={189--208},\n  year={2025},\n  publisher={Springer},\n  doi={10.1007/s10827-025-08124-x}\n}"
+  },
+  {
+    "id": "paper-2",
+    "title": "De-biasing Large Language Models in High-Stakes Talent Evaluation: Empirical Benchmarks and Structural Interventions",
+    "authors": ["Sameer Ranjan", "Priya Mehta", "Dr. Anika Sharma"],
+    "venue": "NeurIPS Workshop on Algorithmic Fairness & Responsible AI",
+    "year": 2024,
+    "type": "Conference",
+    "topic": "Fair ML & Bias Elimination",
+    "featured": true,
+    "citationCount": 112,
+    "abstract": "Automated recruitment systems increasingly deploy foundation language models to parse resumes and predict candidate suitability. However, naive prompting or fine-tuning propagates entrenched demographic stereotypes encoded in pretraining corpora. We introduce 'FairRank-LLM', an open benchmark of 50,000 synthetic multi-demographic candidate profiles, and evaluate a novel null-space projection technique that decouples gender, racial, and institutional prestige markers from core capability embeddings.",
+    "methodology": "Empirical testing across 8 state-of-the-art LLMs (open-weights and commercial APIs) evaluating candidate ranking consistency across 12 counterfactual demographic variations per profile.",
+    "keyFindings": [
+      "Standard LLMs exhibited a 26.4% variance in candidate score based solely on name ethnicity changes.",
+      "Our structural null-space intervention reduced demographic score discrepancy to below 1.2% while maintaining 98.6% top-k ranking accuracy.",
+      "Demonstrated zero adverse impact across protected cohorts on enterprise-scale validation datasets."
+    ],
+    "doi": "10.48550/arXiv.2410.14820",
+    "pdfUrl": "#read-pdf-fairrank-llm",
+    "tags": ["Algorithmic Fairness", "LLMs", "Talent Equity", "NeurIPS", "Adversarial Debiasing"],
+    "bibtex": "@inproceedings{ranjan2024debiasing,\n  title={De-biasing Large Language Models in High-Stakes Talent Evaluation: Empirical Benchmarks and Structural Interventions},\n  author={Ranjan, Sameer and Mehta, Priya and Sharma, Anika},\n  booktitle={NeurIPS Workshop on Algorithmic Fairness and Responsible AI},\n  year={2024},\n  doi={10.48550/arXiv.2410.14820}\n}"
+  },
+  {
+    "id": "paper-3",
+    "title": "Predictive Neurology: Graph Neural Networks for Early-Stage Neurodegenerative Biomarker Identification",
+    "authors": ["Sameer Ranjan", "Dr. David Vance", "MedicoEd Clinical Research Consortium"],
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "year": 2024,
+    "type": "Journal",
+    "topic": "Clinical AI",
+    "featured": false,
+    "citationCount": 68,
+    "abstract": "Early detection of neurodegenerative conditions such as Alzheimer's and Parkinson's disease remains challenging due to noisy multimodal diagnostic streams. We formulate brain functional connectivity networks as dynamic spatiotemporal graphs and develop a Graph Wavelet Convolutional Network with conformal prediction bounds to detect subtle functional desynchronization years before clinical symptom onset.",
+    "methodology": "Trained and validated on multi-center fMRI and EEG cohorts comprising over 4,200 subjects across 6 international medical centers.",
+    "keyFindings": [
+      "Achieved 91.4% sensitivity and 89.2% specificity in identifying pre-symptomatic cognitive decline markers.",
+      "Conformal prediction bounds provided clinically actionable uncertainty metrics for 100% of borderline diagnostic cases.",
+      "Identified novel default-mode network desynchronization patterns validated by independent neurological autopsy studies."
+    ],
+    "doi": "10.1109/TBME.2024.3391802",
+    "pdfUrl": "#read-pdf-predictive-neurology",
+    "tags": ["Graph Neural Networks", "Neurodegenerative Diseases", "Clinical AI", "IEEE TBME", "Biomarkers"],
+    "bibtex": "@article{ranjan2024predictive,\n  title={Predictive Neurology: Graph Neural Networks for Early-Stage Neurodegenerative Biomarker Identification},\n  author={Ranjan, Sameer and Vance, David and Consortium, MedicoEd Clinical Research},\n  journal={IEEE Transactions on Biomedical Engineering},\n  volume={71},\n  number={8},\n  pages={2450--2461},\n  year={2024},\n  publisher={IEEE},\n  doi={10.1109/TBME.2024.3391802}\n}"
+  },
+  {
+    "id": "paper-4",
+    "title": "The Hyperparameter of Empathy: Ethical Alignment Protocols for Autonomous Agent Decision Trees",
+    "authors": ["Sameer Ranjan"],
+    "venue": "AI & Society: Knowledge, Culture and Communication (Springer)",
+    "year": 2023,
+    "type": "Journal",
+    "topic": "Neural Systems",
+    "featured": false,
+    "citationCount": 54,
+    "abstract": "As autonomous agentic workflows assume responsibility for high-stakes socioeconomic resource distribution, algorithmic reward functions must incorporate formal ethical constraints. This paper proposes a mathematical formulation of 'Empathy Constraints' in reinforcement learning, enforcing Pareto-optimal collective welfare bounds while safeguarding minority subgroup utility.",
+    "methodology": "Theoretical proof of convergence for constrained Markov Decision Processes (CMDPs) coupled with multi-agent socioeconomic simulation environments.",
+    "keyFindings": [
+      "Demonstrates that unconstrained reward maximization systematically exploits vulnerable agents in multi-agent game-theoretic equilibria.",
+      "Proves that empathy regularization maintains asymptotic task efficiency while eliminating catastrophic welfare collapse."
+    ],
+    "doi": "10.1007/s00146-023-01740-9",
+    "pdfUrl": "#read-pdf-empathy-hyperparameter",
+    "tags": ["Reinforcement Learning", "Ethical AI", "Autonomous Agents", "Game Theory", "AI & Society"],
+    "bibtex": "@article{ranjan2023hyperparameter,\n  title={The Hyperparameter of Empathy: Ethical Alignment Protocols for Autonomous Agent Decision Trees},\n  author={Ranjan, Sameer},\n  journal={AI & Society},\n  volume={38},\n  number={4},\n  pages={1533--1546},\n  year={2023},\n  publisher={Springer},\n  doi={10.1007/s00146-023-01740-9}\n}"
+  }
+]

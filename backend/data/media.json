@@ -1,0 +1,121 @@
+[
+  {
+    "id": "media-1",
+    "title": "Computational Neurology & The Future of Human-AI Symbiosis",
+    "type": "Keynote",
+    "event": "BEYOND AI Global Summit",
+    "date": "November 2025",
+    "duration": "52 mins",
+    "location": "Singapore & Virtual",
+    "mediaType": "video",
+    "featured": true,
+    "description": "Opening keynote at BEYOND AI Summit exploring the intersection of neural plasticity and next-generation gradient optimization. Sameer demonstrates how biological error-correction provides a blueprint for ethical and robust AI systems.",
+    "keyTimestamps": [
+      { "time": "04:15", "topic": "The Energy Paradox: 20 Watts of Brain vs. Megawatts of GPU Clusters" },
+      { "time": "15:30", "topic": "Hidden Hyperparameters: How Context Dictates Loss Function Behavior" },
+      { "time": "28:45", "topic": "Deconstructing Algorithmic Discrimination in Real-Time Talent Screening" },
+      { "time": "42:10", "topic": "Human Agency & The Moral Architecture of Autonomous Agents" }
+    ],
+    "keyTakeaways": [
+      "Biological brains do not perform naive stochastic gradient descent; they leverage recurrent neuromorphic feedback loops.",
+      "Fairness metrics must be incorporated into the loss formulation during training rather than applied as post-hoc filtering.",
+      "Organizations must shift from 'AI adoption' to 'cognitive collaboration'."
+    ],
+    "tags": ["Keynote", "Computational Neurology", "Ethical AI", "BEYOND AI"],
+    "slideDeckUrl": "#download-slides-beyond-ai"
+  },
+  {
+    "id": "media-2",
+    "title": "Eliminating Algorithmic Bias in Global Talent Acquisition",
+    "type": "Podcast",
+    "event": "The Data Frontier Podcast (Ep. 142)",
+    "date": "September 2025",
+    "duration": "64 mins",
+    "location": "San Francisco / Remote",
+    "mediaType": "audio",
+    "featured": true,
+    "description": "In-depth podcast interview on how legacy applicant tracking systems perpetuate historical bias and how MayaMaya's patented skill-graph algorithms evaluate human talent on merit without demographic proxies.",
+    "keyTimestamps": [
+      { "time": "06:20", "topic": "Why Keyword Matching in ATS is Fundamentally Broken" },
+      { "time": "21:40", "topic": "Designing Context-Aware Latent Skill Spaces" },
+      { "time": "39:15", "topic": "The Social Impact of 1,200+ Mentorship Sessions Across 12 Countries" },
+      { "time": "55:00", "topic": "Advice for Aspiring Data Scientists and Research Engineers" }
+    ],
+    "keyTakeaways": [
+      "Removing demographic identifiers from resumes is insufficient because vocabulary and sentence structures encode socio-economic signals.",
+      "Graph neural networks enable multidimensional capability mapping across non-traditional career paths.",
+      "Mentorship is the human layer required to complement algorithmic equity."
+    ],
+    "tags": ["Podcast", "Talent Equity", "MayaMaya", "ATS Systems"],
+    "slideDeckUrl": "#download-podcast-notes"
+  },
+  {
+    "id": "media-3",
+    "title": "From Underground Mining to Data Mining: Lessons in Human Adaptability",
+    "type": "Fireside Chat",
+    "event": "World Innovation & Technology Forum",
+    "date": "July 2025",
+    "duration": "38 mins",
+    "location": "London, UK",
+    "mediaType": "video",
+    "featured": false,
+    "description": "A compelling personal and technical narrative on the cognitive parallels between physical engineering precision and data science resilience, detailing how domain-switching fuels breakthrough innovation.",
+    "keyTimestamps": [
+      { "time": "03:10", "topic": "The Physics of Uncertainty: Geological Drilling vs. High-Dimensional ML" },
+      { "time": "14:40", "topic": "Risk Calculus in High-Stakes Industrial Environments" },
+      { "time": "26:50", "topic": "Cultivating Polymath Thinking in Modern AI Engineering" }
+    ],
+    "keyTakeaways": [
+      "Cross-disciplinary experience creates unparalleled intuition for identifying edge-case failures in AI systems.",
+      "True resilience comes from treating every failure as a Bayesian prior update."
+    ],
+    "tags": ["Fireside Chat", "Career Journey", "Adaptability", "Data Science"],
+    "slideDeckUrl": "#download-fireside-slides"
+  },
+  {
+    "id": "media-4",
+    "title": "Ethical Foundations in Clinical AI Architectures",
+    "type": "Guest Lecture",
+    "event": "MIT Media Lab & Harvard Medical Colloquium",
+    "date": "April 2025",
+    "duration": "75 mins",
+    "location": "Cambridge, MA",
+    "mediaType": "video",
+    "featured": true,
+    "description": "Guest lecture exploring mathematical frameworks for confidence calibration and bias prevention in clinical decision-support systems, referencing research at MedicoEd and doctoral investigations.",
+    "keyTimestamps": [
+      { "time": "08:12", "topic": "Confidence Calibration in Deep Neural Networks for Radiology" },
+      { "time": "29:05", "topic": "Handling Demographic Imbalance in Rare Disease Datasets" },
+      { "time": "51:30", "topic": "The Physician-in-the-Loop Protocol for Clinical Deployment" }
+    ],
+    "keyTakeaways": [
+      "Overconfident neural predictions pose existential safety risks in medical diagnostics.",
+      "Uncertainty estimation via conformal prediction must be standard for healthcare AI models."
+    ],
+    "tags": ["Guest Lecture", "Healthcare AI", "Clinical Systems", "MIT Media Lab"],
+    "slideDeckUrl": "#download-mit-lecture-slides"
+  },
+  {
+    "id": "media-5",
+    "title": "Building Transparent AI in High-Stakes Enterprise Environments",
+    "type": "Panel",
+    "event": "Global AI Governance Summit",
+    "date": "February 2025",
+    "duration": "45 mins",
+    "location": "Geneva, Switzerland",
+    "mediaType": "video",
+    "featured": false,
+    "description": "Panel discussion with leading global policymakers and technical architects on operationalizing algorithmic accountability, EU AI Act compliance, and automated model auditing pipelines.",
+    "keyTimestamps": [
+      { "time": "05:00", "topic": "Translating Regulatory Mandates into CI/CD Test Suites" },
+      { "time": "18:25", "topic": "Post-Hoc Explainability vs. Inherently Interpretable Models" },
+      { "time": "36:40", "topic": "Boardroom Governance: Measuring Algorithmic Risk Exposure" }
+    ],
+    "keyTakeaways": [
+      "Explainability is not a cosmetic dashboard; it is a fundamental engineering requirement for system reliability.",
+      "Continuous runtime monitoring of concept drift is essential for regulated enterprise applications."
+    ],
+    "tags": ["Panel", "Governance", "EU AI Act", "Enterprise AI"],
+    "slideDeckUrl": "#download-governance-panel-deck"
+  }
+]

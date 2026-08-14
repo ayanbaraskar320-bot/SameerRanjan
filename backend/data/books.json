@@ -1,0 +1,153 @@
+[
+  {
+    "id": "book-1",
+    "title": "Humanity & Hyperparameters",
+    "subtitle": "Engineering Compassion and Ethical Resilience into Artificial Intelligence",
+    "year": 2025,
+    "publisher": "Syntropy Academic Press",
+    "isbn": "978-1-954820-11-4",
+    "pages": 348,
+    "category": "AI Ethics",
+    "featured": true,
+    "shortSummary": "A definitive framework connecting the mathematics of loss functions with human decision psychology and moral philosophy.",
+    "description": "Drawing upon years of doctoral research in Computational Neurology and executive leadership in applied machine learning, Sameer Ranjan unveils how the design of objective functions shapes societal values. This book bridges technical optimization algorithms with the profound human capacity for error correction, empathy, and adaptive growth.",
+    "chapters": [
+      {
+        "number": 1,
+        "title": "The Hidden Biases in Objective Functions",
+        "summary": "How mathematical convenience often conceals structural inequities in model training."
+      },
+      {
+        "number": 2,
+        "title": "Synaptic Plasticity vs. Gradient Descent",
+        "summary": "Biological learning mechanisms that preserve contextual subtlety versus brute-force weight tuning."
+      },
+      {
+        "number": 3,
+        "title": "The Architecture of Unbiased Talent Evaluation",
+        "summary": "Deconstructing resume screening pipelines and replacing keyword proxies with skill graphs."
+      },
+      {
+        "number": 4,
+        "title": "Calibrating the Empathy Hyperparameter",
+        "summary": "Practical algorithmic constraints to protect human agency in automated decisions."
+      },
+      {
+        "number": 5,
+        "title": "The Leader's Compass in an Autonomous Era",
+        "summary": "Navigating organizational transformation when AI transitions from tool to collaborator."
+      }
+    ],
+    "endorsements": [
+      {
+        "quote": "A masterclass in bridging computational rigor with humanistic integrity. Mandatory reading for every AI engineer and corporate executive.",
+        "author": "Dr. Elena Rostova",
+        "title": "Director of Ethics in AI, Oxford Institute"
+      },
+      {
+        "quote": "Sameer articulates what the tech industry has ignored for a decade: algorithms are cultural artifacts.",
+        "author": "Marcus Chen",
+        "title": "VP of Engineering, Horizon Robotics"
+      }
+    ],
+    "purchaseLinks": [
+      { "label": "Hardcover Edition", "url": "https://amazon.com", "platform": "Amazon" },
+      { "label": "Academic Library", "url": "https://springer.com", "platform": "Springer / O'Reilly" },
+      { "label": "Digital Kindle / EPUB", "url": "https://barnesandnoble.com", "platform": "Barnes & Noble" }
+    ],
+    "samplePdfUrl": "#sample-chapter-1"
+  },
+  {
+    "id": "book-2",
+    "title": "Algorithmic Equity",
+    "subtitle": "Deconstructing Structural Bias in Modern Machine Learning Systems",
+    "year": 2024,
+    "publisher": "Nexus Tech Publishing",
+    "isbn": "978-0-824190-23-8",
+    "pages": 290,
+    "category": "Machine Learning",
+    "featured": true,
+    "shortSummary": "A hands-on engineering guide to auditing, detecting, and mathematically mitigating algorithmic discrimination in enterprise models.",
+    "description": "Algorithms reflect the data they ingest, and historical data reflects historical prejudice. In 'Algorithmic Equity', Sameer provides mathematical proofs, audit frameworks, and code architectures to identify differential impact across demographic subgroups and ensure equitable outcomes across hiring, credit, and healthcare.",
+    "chapters": [
+      {
+        "number": 1,
+        "title": "The Anatomy of Algorithmic Discrimination",
+        "summary": "Statistical parity vs. equal opportunity vs. counterfactual fairness."
+      },
+      {
+        "number": 2,
+        "title": "Data Cleansing vs. Representation Repair",
+        "summary": "Why removing protected attributes fails to eliminate proxy discrimination."
+      },
+      {
+        "number": 3,
+        "title": "Auditing Deep Ensembles",
+        "summary": "Interpretable surrogate models and adversarial debiasing techniques."
+      },
+      {
+        "number": 4,
+        "title": "Regulatory Compliance & Global Standards",
+        "summary": "Navigating the EU AI Act, US EEOC guidelines, and ISO/IEC 42001."
+      }
+    ],
+    "endorsements": [
+      {
+        "quote": "The first book to provide both the high-level policy rationale and the exact Python tensor operations to fix unfair models.",
+        "author": "Dr. Rajesh Kumar",
+        "title": "Chair of Data Science, IIT Bombay"
+      }
+    ],
+    "purchaseLinks": [
+      { "label": "Order on Amazon", "url": "https://amazon.com", "platform": "Amazon" },
+      { "label": "Publisher Direct", "url": "https://nexuspub.com", "platform": "Nexus Press" }
+    ],
+    "samplePdfUrl": "#sample-chapter-equity"
+  },
+  {
+    "id": "book-3",
+    "title": "Neural Narratives",
+    "subtitle": "From Biological Synapses to Deep Learning Architectures",
+    "year": 2026,
+    "publisher": "Cognitive Science Monograph Series",
+    "isbn": "978-3-030-91823-1",
+    "pages": 412,
+    "category": "Computational Neurology",
+    "featured": false,
+    "shortSummary": "Doctoral research exploring how the human brain's energy efficiency and neural plasticity can inspire next-gen neuromorphic computing.",
+    "description": "Biological brains compute with mere 20 Watts of power while maintaining contextual awareness and continuous learning without catastrophic forgetting. This monograph explores computational neurology paradigms and neuromorphic feedback loops for sustainable, resilient artificial intelligence.",
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Thermodynamics of Cortical Computation",
+        "summary": "Sparse coding and spike-timing-dependent plasticity (STDP)."
+      },
+      {
+        "number": 2,
+        "title": "Mitigating Catastrophic Forgetting",
+        "summary": "Consolidation algorithms inspired by slow-wave sleep in biological neural circuits."
+      },
+      {
+        "number": 3,
+        "title": "Clinical Diagnostic Embeddings",
+        "summary": "Translating electrophysiological signals into graph neural network representations."
+      },
+      {
+        "number": 4,
+        "title": "Future Horizons in Neuromorphic Silicon",
+        "summary": "Event-driven hardware and in-memory analog computing architectures."
+      }
+    ],
+    "endorsements": [
+      {
+        "quote": "A groundbreaking synthesis that will guide neuromorphic AI researchers for the next decade.",
+        "author": "Prof. David Vance",
+        "title": "Computational Neuroscience Lab, Cambridge"
+      }
+    ],
+    "purchaseLinks": [
+      { "label": "Pre-Order Academic Edition", "url": "https://springer.com", "platform": "Academic Press" }
+    ],
+    "samplePdfUrl": "#sample-neural-narratives"
+  }
+]

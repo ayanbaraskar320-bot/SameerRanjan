@@ -1,0 +1,64 @@
+{
+  "name": "Sameer Ranjan",
+  "credentials": "Ph.D. Researcher · Data Scientist · Inventor",
+  "title": "Co-Founder · Data Scientist · Keynote Speaker · Computational Neurology Researcher",
+  "roles": [
+    "Co-Founder & CTO at MayaMaya",
+    "Doctoral Researcher in Computational Neurology",
+    "International Keynote Speaker",
+    "Executive Mentor & AI Ethics Advisor"
+  ],
+  "tagline": "Empowering Humanity Through Ethical AI, Data & Knowledge",
+  "philosophy": {
+    "quote": "Life is all about choices and learning from mistakes — just like technology learns and rectifies itself from hidden hyperparameters.",
+    "subtext": "True intelligence is not merely the optimization of loss functions, but the deliberate cultivation of ethical compass and human resilience."
+  },
+  "stats": {
+    "keynotes": "48+",
+    "mentees": "1,200+",
+    "countries": "12",
+    "patents": "3",
+    "citations": "420+",
+    "books": "3"
+  },
+  "affiliations": [
+    { "name": "BEYOND AI Summit", "role": "Keynote Speaker" },
+    { "name": "MayaMaya", "role": "Co-Founder & CTO" },
+    { "name": "MedicoEd", "role": "Founder" },
+    { "name": "Catenate Advisory", "role": "Partner" },
+    { "name": "Topmate", "role": "Top AI Mentor" },
+    { "name": "WhitegloveAI", "role": "Strategic Contributor" }
+  ],
+  "contact": {
+    "email": "hello@sameerranjan.com",
+    "bookingEmail": "book@sameerranjan.com",
+    "responseTime": "Within 24 hours",
+    "location": "Mumbai, India 🇮🇳 & Global"
+  },
+  "socials": [
+    {
+      "platform": "LinkedIn",
+      "handle": "linkedin.com/in/sameerranjan",
+      "url": "https://linkedin.com/in/sameerranjan",
+      "icon": "in"
+    },
+    {
+      "platform": "Topmate",
+      "handle": "topmate.io/sameerranjan",
+      "url": "https://topmate.io/sameerranjan",
+      "icon": "mentor"
+    },
+    {
+      "platform": "Google Scholar",
+      "handle": "scholar.google.com/citations?user=sameerranjan",
+      "url": "https://scholar.google.com",
+      "icon": "scholar"
+    },
+    {
+      "platform": "GitHub",
+      "handle": "github.com/sameerranjan",
+      "url": "https://github.com",
+      "icon": "code"
+    }
+  ]
+}

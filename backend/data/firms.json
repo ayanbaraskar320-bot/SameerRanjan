@@ -1,0 +1,124 @@
+[
+  {
+    "id": "firm-1",
+    "name": "MayaMaya",
+    "role": "Co-Founder & Chief Technology Officer",
+    "tenure": "2021 — Present",
+    "type": "Founded Venture",
+    "category": "AI Talent Infrastructure & Ethical Hiring",
+    "tagline": "The World's First Bias-Free AI Talent Ecosystem",
+    "logoText": "MM",
+    "featured": true,
+    "overview": "MayaMaya was built on a singular conviction: human potential should never be filtered out by demographic proxies or broken keyword algorithms. As Co-Founder and CTO, Sameer architected the patent-protected skill-graph engine that analyzes multidimensional candidate capability, eliminates unconscious bias in real time, and connects world-class talent with progressive enterprises.",
+    "impactMetrics": [
+      { "value": "350k+", "label": "Candidate Profiles Evaluated" },
+      { "value": "99.4%", "label": "Demographic Parity Score" },
+      { "value": "4.2x", "label": "Increase in Underrepresented Hires" },
+      { "value": "3 Patents", "label": "Core Algorithmic IP" }
+    ],
+    "technologies": ["Graph Neural Networks", "Null-Space Projection", "Distributed PyTorch", "TypeScript / React", "PostgreSQL"],
+    "caseStudy": {
+      "challenge": "Global fintech enterprise experienced a 70% attrition of non-traditional engineering applicants at the initial algorithmic resume screening phase.",
+      "solution": "Deployed MayaMaya's context-aware skill graph pipeline, replacing keyword matching with latent capability vectors and unbiased ranking constraints.",
+      "result": "Zero demographic bias across 40,000 applicants and a 62% reduction in time-to-hire with superior 1-year retention rates."
+    },
+    "websiteUrl": "https://mayamaya.ai"
+  },
+  {
+    "id": "firm-2",
+    "name": "MedicoEd",
+    "role": "Founder & Technical Director",
+    "tenure": "2022 — Present",
+    "type": "Founded Venture",
+    "category": "Healthcare AI & Clinical Decision Simulation",
+    "tagline": "Next-Generation Neurological AI Education & Diagnostic Simulation",
+    "logoText": "ME",
+    "featured": true,
+    "overview": "MedicoEd bridges the gap between frontier computational neurology research and practical clinical training. The platform provides simulated, interactive diagnostic scenarios powered by neuromorphic neural networks, enabling medical practitioners and researchers to practice high-stakes decision-making with verifiable confidence intervals.",
+    "impactMetrics": [
+      { "value": "18+", "label": "Medical Institutions Onboarded" },
+      { "value": "45k+", "label": "Clinical Simulations Completed" },
+      { "value": "34%", "label": "Diagnostic Error Rate Reduction" },
+      { "value": "2 US Patents", "label": "Licensed Diagnostics IP" }
+    ],
+    "technologies": ["Neuromorphic Computing", "Conformal Prediction", "Graph Wavelet Networks", "Medical Imaging ML", "FastAPI / Python"],
+    "caseStudy": {
+      "challenge": "Medical residents struggled to identify early-stage, atypical neurodegenerative symptoms during fast-paced triage shifts.",
+      "solution": "Implemented MedicoEd's interactive diagnostic simulation engine with real-time uncertainty calibration feedback.",
+      "result": "Participating hospitals observed a 34% increase in early diagnostic accuracy within 90 days of curriculum deployment."
+    },
+    "websiteUrl": "https://medicoed.org"
+  },
+  {
+    "id": "firm-3",
+    "name": "Catenate Advisory",
+    "role": "Principal AI Strategist & Executive Partner",
+    "tenure": "2023 — Present",
+    "type": "Advisory & Governance",
+    "category": "Enterprise AI Governance & Model Auditing",
+    "tagline": "Translating Frontier AI Ethics into Boardroom Strategy",
+    "logoText": "CA",
+    "featured": false,
+    "overview": "Catenate Advisory partners with Fortune 500 boards and technology leadership teams to audit algorithmic architectures, prepare for global regulatory compliance (EU AI Act, FTC mandates), and implement trustworthy, resilient AI transformation strategies.",
+    "impactMetrics": [
+      { "value": "$1.4B+", "label": "Enterprise Asset Value Audited" },
+      { "value": "100%", "label": "EU AI Act Compliance Track Record" },
+      { "value": "24", "label": "Executive Board Workshops Conducted" }
+    ],
+    "technologies": ["Model Risk Management (MRM)", "Adversarial Auditing", "ISO/IEC 42001", "Governance Frameworks"],
+    "caseStudy": {
+      "challenge": "Tier-1 retail banking conglomerate faced regulatory scrutiny over black-box credit risk scoring models.",
+      "solution": "Conducted comprehensive fairness & explainability audit, instituting counterfactual interpretability dashboards.",
+      "result": "Passed central bank algorithmic audits with zero infractions and established an ongoing AI ethics board."
+    },
+    "websiteUrl": "https://catenate.io"
+  },
+  {
+    "id": "firm-4",
+    "name": "WhitegloveAI",
+    "role": "Strategic Advisor & Technical Contributor",
+    "tenure": "2024 — Present",
+    "type": "Partner",
+    "category": "Bespoke Agentic Automation & Neuro-Symbolic Pipelines",
+    "tagline": "High-Precision Autonomous Agent Systems for Enterprise Workflows",
+    "logoText": "WG",
+    "featured": false,
+    "overview": "WhitegloveAI builds specialized, self-correcting AI agent swarms for complex enterprise data pipelines. Sameer advises on agent alignment, memory consolidation architectures, and fault-tolerant neuro-symbolic reasoning.",
+    "impactMetrics": [
+      { "value": "99.9%", "label": "Agent Execution Reliability" },
+      { "value": "12M+", "label": "Automated Workflows Executed" },
+      { "value": "8x", "label": "Productivity Acceleration" }
+    ],
+    "technologies": ["Autonomous Multi-Agent Systems", "Neuro-Symbolic Reasoning", "Vector Databases", "LangChain / LlamaIndex"],
+    "caseStudy": {
+      "challenge": "Enterprise legal operations drowned in complex cross-border contract compliance reviews.",
+      "solution": "Architected multi-agent verification trees with explicit human-in-the-loop oversight triggers.",
+      "result": "Reduced document turnaround time from 5 days to 28 minutes while eliminating contractual compliance errors."
+    },
+    "websiteUrl": "https://whiteglove.ai"
+  },
+  {
+    "id": "firm-5",
+    "name": "Cognitive Ventures Lab",
+    "role": "Founding Angel Investor & Research Fellow",
+    "tenure": "2023 — Present",
+    "type": "Venture Lab",
+    "category": "Deeptech, Neuromorphic Silicon & Bio-AI Incubator",
+    "tagline": "Catalyzing Breakthroughs at the Intersection of Biology and Silicon",
+    "logoText": "CV",
+    "featured": false,
+    "overview": "An early-stage incubator and syndicate providing seed capital, technical mentorship, and computational neurology lab access to visionary founders building ethical AI and bio-computational systems.",
+    "impactMetrics": [
+      { "value": "9", "label": "Portfolio Deeptech Startups" },
+      { "value": "$18M+", "label": "Follow-on Capital Raised" },
+      { "value": "100%", "label": "Mentorship Continuity" }
+    ],
+    "technologies": ["Neuromorphic Silicon", "Brain-Computer Interfaces", "Synthetic Biology ML", "Edge AI"],
+    "caseStudy": {
+      "challenge": "Early-stage neuromorphic sensor startup struggled to demonstrate software-hardware co-design convergence.",
+      "solution": "Provided hands-on algorithm architecture guidance and connected founders with clinical research testbeds.",
+      "result": "Successfully secured $4.5M Series Seed and demonstrated 10x energy reduction over traditional GPU sensors."
+    },
+    "websiteUrl": "https://cognitiveventures.io"
+  }
+]

@@ -1,0 +1,30 @@
+export const C = {
+  bg: '#f7f7f7',
+  surface: '#ffffff',
+  surfaceAlt: '#efefef',
+  surfaceDim: '#e5e5e5',
+  border: '#d4d4d4',
+  borderStrong: '#bdbdbd',
+  borderLight: '#e5e5e5',
+  blue: '#404040',
+  blueLight: '#525252',
+  blueMuted: 'rgba(64,64,64,0.08)',
+  amber: '#262626',
+  amberMuted: 'rgba(38,38,38,0.08)',
+  accentGold: '#b45309',
+  accentGoldBg: 'rgba(180, 83, 9, 0.08)',
+  accentGreen: '#15803d',
+  accentGreenBg: 'rgba(21, 128, 61, 0.08)',
+  text: '#1a1a1a',
+  textMuted: '#737373',
+  textDim: '#a3a3a3',
+  primaryDark: '#1a1a1a',
+  primaryHover: '#262626',
+};
+
+export const shadows = {
+  sm: '0 2px 8px rgba(0,0,0,0.04)',
+  md: '0 4px 16px rgba(0,0,0,0.06)',
+  lg: '0 12px 36px rgba(0,0,0,0.08)',
+  xl: '0 20px 60px rgba(0,0,0,0.12)',
+};
